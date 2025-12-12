@@ -5,20 +5,23 @@
 //  Created by Faruk Kuz on 9.12.2025.
 //
 
-#include <stdio.h>
 #include "so_long.h"
 
-int main(int argc, char **argv) {
+int main(int argc, char **argv)
+{
+    //char    **str;
+    t_map   *map;
+    int     i;
 
-    int a;
-
-    if (argc != 2)
-        return (0);
-    a = check_norm(argv[1]);
-    if (a == 1)
-        printf("success\n");
-    else
-        printf("error\n");
-    
+    if (argc == 2)
+        printf("Dosya: %s\n", argv[1]);
+    //str = NULL;
+    map = create_map(argv[2]);
+    i = 0;
+    while (map->map[i])
+    {
+        printf("%s\n", map->map[i]);
+        i++;
+    }
     return (0);
 }

@@ -7,16 +7,6 @@
 
 #include "so_long.h"
 
-static int    ft_strlen(char *s)
-{
-    int    i;
-
-    i = 0;
-    while (s[i])
-        i++;
-    return (i);
-}
-
 int    check_norm(char *str)
 {
     int len;
